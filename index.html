@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bloomora</title>
+
+    <!-- Tailwind CSS CDN Link -->
+
+    <link
+      href="
+https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
+"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav
+      class="bg-green-200 p-3 flex items-center justify-between shadow-2xl md:bg-green-300 xl:bg-green-400 sticky top-0 z-10"
+    >
+      <h1 class="text-2xl font-bold">BLOOMORA</h1>
+
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 16 16"
+        fill="currentColor"
+        width="30"
+        height="30"
+        class="md:hidden"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M2 3.75A.75.75 0 0 1 2.75 3h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 3.75ZM2 8a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 8Zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z"
+          clip-rule="evenodd"
+        />
+      </svg>
+      <ul class="text-gray-700 gap-5 justify-around hidden md:flex">
+        <li><a class="hover:text-black hover:underline" href="">Home</a></li>
+        <li>
+          <a class="hover:text-black hover:underline" href="product.html"
+            >Product</a
+          >
+        </li>
+        <li><a class="hover:text-black hover:underline" href="">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="bg-green-200 p-5 md:p-10 flex justify-center">
+      <div>
+        <p class="p-2 mb-4">Fresh Looks. Timeless Beauty.</p>
+        <h2 class="font-bold text-2xl md:text-4xl p-2 pb-4 mb-4">
+          Premium fresh and artificial flowers for every corner
+        </h2>
+        <button class="border-2 border-b-black rounded-xl px-4 bg-white">
+          <a href="product.html">Shop flowers</a>
+        </button>
+        <button
+          class="border-2 border-b-black rounded-xl px-4 bg-black text-white"
+        >
+          <a href="">Watch collections</a>
+        </button>
+        <p class="pt-3 pl-2 mt-4 mb-2">
+          250+ Premium Products | 24/7 Customer Support | 1000+ Happy Customers
+        </p>
+      </div>
+      <div class="hidden md:flex">
+        <img
+          src="./images/section_img.avif"
+          alt="home plant image"
+          class="w-60"
+        />
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="text-center mt-4">
+      <h1 class="font-bold text-2xl">About Us</h1>
+      <p>
+        The site is to transform ordinary spaces with the elegance of flowers
+        and greenery.
+      </p>
+      <div class="md:flex mt-3">
+        <div class="border-black border-2 rounded-xl m-2 p-2 flex-1">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="w-20 inline"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M7.502 6h7.128A3.375 3.375 0 0 1 18 9.375v9.375a3 3 0 0 0 3-3V6.108c0-1.505-1.125-2.811-2.664-2.94a48.972 48.972 0 0 0-.673-.05A3 3 0 0 0 15 1.5h-1.5a3 3 0 0 0-2.663 1.618c-.225.015-.45.032-.673.05C8.662 3.295 7.554 4.542 7.502 6ZM13.5 3A1.5 1.5 0 0 0 12 4.5h4.5A1.5 1.5 0 0 0 15 3h-1.5Z"
+              clip-rule="evenodd"
+            />
+            <path
+              fill-rule="evenodd"
+              d="M3 9.375C3 8.339 3.84 7.5 4.875 7.5h9.75c1.036 0 1.875.84 1.875 1.875v11.25c0 1.035-.84 1.875-1.875 1.875h-9.75A1.875 1.875 0 0 1 3 20.625V9.375ZM6 12a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V12Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75ZM6 15a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V15Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75ZM6 18a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75V18Zm2.25 0a.75.75 0 0 1 .75-.75h3.75a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75Z"
+              clip-rule="evenodd"
+            />
+          </svg>
+          <h2 class="font-bold text-xl">Large Assortment</h2>
+          <p>
+            Explore a wide range of premium artificial flowers, fresh blooms,
+            indoor plants, and decorative arrangements for every occasion and
+            space.
+          </p>
+        </div>
+        <div class="border-black border-2 rounded-xl m-2 p-2 flex-1">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="w-20 inline"
+          >
+            <path
+              d="M3.375 4.5C2.339 4.5 1.5 5.34 1.5 6.375V13.5h12V6.375c0-1.036-.84-1.875-1.875-1.875h-8.25ZM13.5 15h-12v2.625c0 1.035.84 1.875 1.875 1.875h.375a3 3 0 1 1 6 0h3a.75.75 0 0 0 .75-.75V15Z"
+            />
+            <path
+              d="M8.25 19.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0ZM15.75 6.75a.75.75 0 0 0-.75.75v11.25c0 .087.015.17.042.248a3 3 0 0 1 5.958.464c.853-.175 1.522-.935 1.464-1.883a18.659 18.659 0 0 0-3.732-10.104 1.837 1.837 0 0 0-1.47-.725H15.75Z"
+            />
+            <path d="M19.5 19.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0Z" />
+          </svg>
+
+          <h2 class="font-bold text-xl">Free & Fast Shipping</h2>
+          <p>
+            Enjoy quick, reliable delivery with secure packaging to ensure your
+            flowers and plants arrive fresh and in perfect condition.
+          </p>
+        </div>
+        <div class="border-black border-2 rounded-xl m-2 p-2 flex-1">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="w-20 inline"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M19.5 9.75a.75.75 0 0 1-.75.75h-4.5a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 1 1.5 0v2.69l4.72-4.72a.75.75 0 1 1 1.06 1.06L16.06 9h2.69a.75.75 0 0 1 .75.75Z"
+              clip-rule="evenodd"
+            />
+            <path
+              fill-rule="evenodd"
+              d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z"
+              clip-rule="evenodd"
+            />
+          </svg>
+
+          <h2 class="font-bold text-xl">24/7 Support</h2>
+          <p>
+            We're here anytime to assist you with orders, products, and customer
+            service.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestseller section -->
+    <section>
+      <h2 class="font-bold text-2xl text-center mt-4">Best Seller</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">
+        <div class="text-center">
+          <img
+            src="./images/bestseller_1.png"
+            alt=""
+            width="200px"
+            class="inline hover:shadow-2xl transform hover:translate-x-2 hover:translate-y-2"
+          />
+          <h3 class="text-xl">Snake plant</h3>
+          <p>₹450</p>
+        </div>
+        <div class="text-center">
+          <img
+            src="./images/bestseller_2.png"
+            alt=""
+            width="200px"
+            class="inline hover:shadow-2xl transform hover:translate-x-2 hover:translate-y-2"
+          />
+          <h3 class="text-xl">Peace Lily</h3>
+          <p>₹450</p>
+        </div>
+        <div class="text-center">
+          <img
+            src="./images/bestseller_3.png"
+            alt=""
+            width="200px"
+            class="inline hover:shadow-2xl transform hover:translate-x-2 hover:translate-y-2"
+          />
+          <h3 class="text-xl">Spider plant</h3>
+          <p>₹350</p>
+        </div>
+        <div class="text-center">
+          <img
+            src="./images/bestseller_4.png"
+            alt=""
+            width="200px"
+            class="inline hover:shadow-2xl transform hover:translate-x-2 hover:translate-y-2"
+          />
+          <h3 class="text-xl">Swiss cheese plant</h3>
+          <p>₹450</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review section -->
+    <section>
+      <h2 class="text-2xl font-bold text-center my-5">Customer Reviews</h2>
+      <div class="mx-3 justify-items-center">
+        <div class="bg-green-900 mb-3 p-5 container">
+          <p class="text-white">
+            "Absolutely loved the flower collection! The quality exceeded my
+            expectations, and the delivery was fast. My home feels brighter and
+            more beautiful with these gorgeous plants and flowers."
+          </p>
+          <p class="text-yellow-300">Karthick</p>
+        </div>
+        <div class="bg-green-900 mb-3 p-5 container">
+          <p class="text-white">
+            "Excellent customer service and a wonderful variety of artificial
+            and natural flowers. Every product was carefully packed and arrived
+            in perfect condition. Highly recommended for flower lovers!"
+          </p>
+          <p class="text-yellow-300">Swathi</p>
+        </div>
+        <div class="bg-green-900 mb-3 p-5 container">
+          <p class="text-white">
+            "Beautiful designs, affordable prices, and outstanding quality. The
+            flowers look fresh and elegant, making them perfect for home
+            decoration and special occasions. I'll definitely shop here again."
+          </p>
+          <p class="text-yellow-300">Anumaya</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="text-center">
+      <h2 class="text-2xl font-bold mt-5">Join our News Letter</h2>
+      <p>
+        Experience the beauty of every season. Subscribe for premium offers,
+        floral trends, and exclusive updates.
+      </p>
+      <input type="text" class="border border-black w-8/12 mt-2" /><br />
+      <button class="bg-black text-white p-2 m-2 hover:underline">
+        Subscribe
+      </button>
+    </section>
+
+    <!-- footer -->
+    <footer>
+      <div class="bg-green-300 p-6">
+        <h2 class="font-bold text-3xl">BLOOMORA</h2>
+        <p>Inspired by nature, crafted with care, and delivered with love.</p>
+        <p>@Bloomora.com</p>
+        <p>© 2026 Bloomora. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
