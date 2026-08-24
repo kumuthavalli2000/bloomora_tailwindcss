@@ -22,12 +22,13 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
       <h1 class="text-2xl font-bold">BLOOMORA</h1>
 
       <svg
+      id="menuicon"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 16 16"
         fill="currentColor"
         width="30"
         height="30"
-        class="md:hidden"
+        class="md:hidden" 
       >
         <path
           fill-rule="evenodd"
@@ -36,16 +37,38 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         />
       </svg>
       <ul class="text-gray-700 gap-5 justify-around hidden md:flex">
-        <li><a class="hover:text-black hover:underline" href="">Home</a></li>
+        <li><a class="hover:text-black hover:underline" href="index.html">Home</a></li>
         <li>
-          <a class="hover:text-black hover:underline" href="product.html">Product</a>
+          <a class="hover:text-black hover:underline" href="product.html"
+            >Product</a
+          >
         </li>
         <li>
-          <a class="hover:text-black hover:underline" href="contact.html">Contact</a>
+          <a class="hover:text-black hover:underline" href="contact.html"
+            >Contact</a
+          >
         </li>
       </ul>
     </nav>
-
+    <!-- mobile-navbar -->
+    <section class="bg-green-200 fixed z-20  top-0 transition-all duration-1000" id="mobilenav" style="width: 50%;height: 100vh;right: -50%;">
+      <div id="close-symbol" class="text-right p-5 cursor-pointer">
+        <p>X</p>
+      </div>
+      <ul class="text-gray-700 flex flex-col items-center gap-5 justify-around md:flex">
+        <li><a class="hover:text-black hover:underline" href="index.html">Home</a></li>
+        <li>
+          <a class="hover:text-black hover:underline" href="product.html"
+            >Product</a
+          >
+        </li>
+        <li>
+          <a class="hover:text-black hover:underline" href="contact.html"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </section>
     <!-- Header Section -->
     <section class="bg-green-200 p-5 md:p-10 flex justify-center">
       <div>
@@ -257,5 +280,22 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         <p>© 2026 Bloomora. All Rights Reserved.</p>
       </div>
     </footer>
+
+<!-- javascript -->
+    <script>
+      var sidebar= document.getElementById("mobilenav")
+      var menuicon= document.getElementById("menuicon")
+      var close= document.getElementById("close-symbol")
+
+      menuicon.addEventListener("click", function(){
+        sidebar.style.right=0
+        
+      })
+
+      close.addEventListener("click", function(){
+        sidebar.style.right="-50%"
+      })
+    </script>
   </body>
+
 </html>

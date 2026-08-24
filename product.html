@@ -20,29 +20,65 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
       class="bg-green-200 p-3 flex items-center justify-between shadow-2xl md:bg-green-300 xl:bg-green-400 sticky top-0 z-10"
     >
       <h1 class="text-2xl font-bold">BLOOMORA</h1>
-      <a href="index.html">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 16 16"
-          fill="currentColor"
-          width="30"
-          height="30"
-          class="md:hidden"
-        >
-          <path
-            fill-rule="evenodd"
-            d="M2 3.75A.75.75 0 0 1 2.75 3h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 3.75ZM2 8a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 8Zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z"
-            clip-rule="evenodd"
-          /></svg
-      ></a>
+
+      <svg
+        id="menuicon"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 16 16"
+        fill="currentColor"
+        width="30"
+        height="30"
+        class="md:hidden"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M2 3.75A.75.75 0 0 1 2.75 3h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 3.75ZM2 8a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 8Zm0 4.25a.75.75 0 0 1 .75-.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z"
+          clip-rule="evenodd"
+        />
+      </svg>
       <ul class="text-gray-700 gap-5 justify-around hidden md:flex">
         <li>
           <a class="hover:text-black hover:underline" href="index.html">Home</a>
         </li>
-        <li><a class="hover:text-black hover:underline" href="">Product</a></li>
-        <li><a class="hover:text-black hover:underline" href="contact.html">Contact</a></li>
+        <li>
+          <a class="hover:text-black hover:underline" href="product.html"
+            >Product</a
+          >
+        </li>
+        <li>
+          <a class="hover:text-black hover:underline" href="contact.html"
+            >Contact</a
+          >
+        </li>
       </ul>
     </nav>
+    <!-- mobile-navbar -->
+    <section
+      class="bg-green-200 fixed z-20 top-0 transition-all duration-1000"
+      id="mobilenav"
+      style="width: 50%; height: 100vh; right: -50%"
+    >
+      <div id="close-symbol" class="text-right p-5 cursor-pointer">
+        <p>X</p>
+      </div>
+      <ul
+        class="text-gray-700 flex flex-col items-center gap-5 justify-around md:flex"
+      >
+        <li>
+          <a class="hover:text-black hover:underline" href="index.html">Home</a>
+        </li>
+        <li>
+          <a class="hover:text-black hover:underline" href="product.html"
+            >Product</a
+          >
+        </li>
+        <li>
+          <a class="hover:text-black hover:underline" href="contact.html"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </section>
     <!-- product section -->
     <section class="text-center">
       <h2 class="font-bold text-2xl my-2">Our Products</h2>
@@ -50,13 +86,14 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         type="text"
         placeholder="Search more"
         class="border border-black w-9/12"
+        id="search"
       />
       <button class="bg-green-300 text-black p-1 rounded-xl">Enter</button>
     </section>
     <!-- Header section -->
     <section>
       <h2 class="font-bold text-2xl text-center mt-4">Indoor plants</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 box" >
         <div class="text-center">
           <img
             src="./images/bestseller_5.png"
@@ -103,8 +140,8 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
     <!-- Bottom_section -->
     <section class="bg-emerald-300">
       <h2 class="font-bold text-2xl text-center mt-4">Outdoor plants</h2>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4">
-        <div class="text-center">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 my-4 box" >
+        <div class="text-center ">
           <img
             src="./images/outdoor_1 (1).png"
             alt=""
@@ -156,5 +193,37 @@ https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
         <p>© 2026 Bloomora. All Rights Reserved.</p>
       </div>
     </footer>
+
+    <!-- javascript -->
+    <script>
+      var sidebar = document.getElementById("mobilenav");
+      var menuicon = document.getElementById("menuicon");
+      var close = document.getElementById("close-symbol");
+
+      menuicon.addEventListener("click", function () {
+        sidebar.style.right = 0;
+      });
+
+      close.addEventListener("click", function () {
+        sidebar.style.right = "-50%";
+      });
+
+      var search = document.getElementById("search");
+      var box = document.querySelectorAll(".box");
+      var product = document.querySelectorAll(".box > div");
+
+      search.addEventListener("keyup", function () {
+        var enteredValue = event.target.value.toUpperCase();
+
+        for (count = 0; count < product.length; count = count + 1) {
+          var productname = product[count].querySelector("h3").textContent
+          if (productname.toUpperCase().indexOf(enteredValue) < 0) {
+            product[count].style.display = "none";
+          } else {
+            product[count].style.display = "block";
+          }
+        }
+      });
+    </script>
   </body>
 </html>
